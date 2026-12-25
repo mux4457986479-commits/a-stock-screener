@@ -1,10 +1,10 @@
 {
   "ok": true,
   "stale": false,
-  "updated_at": "2026-12-25T15:12:10+08:00",
-  "generated_at": "2026-12-25T15:12:10+08:00",
+  "updated_at": "2026-12-25T23:04:06+08:00",
+  "generated_at": "2026-12-25T23:04:06+08:00",
   "source": "tencent",
-  "total_count": 5214,
+  "total_count": 5224,
   "message": "success",
   "thresholds": [
     10.0,
@@ -17,9 +17,9 @@
   "require_holder_decline": true,
   "holder_stats": {
     "scanned": 168,
-    "ok": 168,
-    "declined": 64,
-    "failed": 0
+    "ok": 167,
+    "declined": 63,
+    "failed": 1
   },
   "min_volume_ratio": 1.5,
   "chip_stats": {
@@ -804,8 +804,8 @@
           "医药商业",
           "医药流通",
           "福建板块",
-          "内贸流通",
-          "深股通"
+          "破净股",
+          "内贸流通"
         ],
         "score": 64.83,
         "holder_num": 45196.0,
@@ -1148,34 +1148,6 @@
         "holder_change_ratio": -6.514321630601,
         "holder_avg_shares": 21211.5174086347,
         "holder_date": "2026-09-30"
-      },
-      {
-        "code": "600742",
-        "name": "富维股份",
-        "price": 7.2,
-        "pct": 0.28,
-        "amount": 50830000.0,
-        "turnover": 0.95,
-        "vol_ratio": 1.53,
-        "pe": 14.68,
-        "pe_ttm": 15.47,
-        "pb": 0.63,
-        "total_cap": 5350000000.0,
-        "float_cap": 5350000000.0,
-        "main_net": null,
-        "concepts": [
-          "汽车",
-          "汽车零部件",
-          "车身附件及饰件",
-          "吉林板块",
-          "疑似减持受限",
-          "低市净率"
-        ],
-        "score": 46.95,
-        "holder_num": 25714.0,
-        "holder_change_ratio": -0.155315679118,
-        "holder_avg_shares": 28897.0164112935,
-        "holder_date": "2026-12-10"
       },
       {
         "code": "601616",
