@@ -1,8 +1,8 @@
 {
   "ok": true,
   "stale": false,
-  "updated_at": "2026-12-31T23:41:17+08:00",
-  "generated_at": "2026-12-31T23:41:17+08:00",
+  "updated_at": "2027-01-01T15:49:09+08:00",
+  "generated_at": "2027-01-01T15:49:09+08:00",
   "source": "tencent",
   "total_count": 5216,
   "message": "success",
@@ -17,9 +17,9 @@
   "require_holder_decline": true,
   "holder_stats": {
     "scanned": 233,
-    "ok": 232,
-    "declined": 108,
-    "failed": 1
+    "ok": 230,
+    "declined": 106,
+    "failed": 3
   },
   "min_volume_ratio": 1.5,
   "chip_stats": {
@@ -111,34 +111,6 @@
         "holder_num": 109599.0,
         "holder_change_ratio": -9.54043480414,
         "holder_avg_shares": 10390.1107491857,
-        "holder_date": "2026-09-30"
-      },
-      {
-        "code": "603588",
-        "name": "高能时代",
-        "price": 8.93,
-        "pct": 2.41,
-        "amount": 291150000.0,
-        "turnover": 2.16,
-        "vol_ratio": 1.57,
-        "pe": 8.48,
-        "pe_ttm": 9.75,
-        "pb": 1.32,
-        "total_cap": 13602000000.000002,
-        "float_cap": 13602000000.000002,
-        "main_net": null,
-        "concepts": [
-          "环保",
-          "环境治理",
-          "固废治理",
-          "北京板块",
-          "回购计划",
-          "低市盈率"
-        ],
-        "score": 105.17,
-        "holder_num": 52641.0,
-        "holder_change_ratio": -11.083897775451,
-        "holder_avg_shares": 28936.2750897589,
         "holder_date": "2026-09-30"
       },
       {
@@ -2296,34 +2268,6 @@
         "holder_change_ratio": -0.74287877354,
         "holder_avg_shares": 114411.76467083,
         "holder_date": "2026-09-30"
-      },
-      {
-        "code": "300605",
-        "name": "恒锋信息",
-        "price": 7.82,
-        "pct": 4.83,
-        "amount": 62340000.0,
-        "turnover": 6.27,
-        "vol_ratio": 1.6,
-        "pe": -16.76,
-        "pe_ttm": -13.86,
-        "pb": 3.29,
-        "total_cap": 988000000.0000001,
-        "float_cap": 1291000000.0,
-        "main_net": null,
-        "concepts": [
-          "计算机",
-          "软件开发",
-          "垂直应用软件",
-          "福建板块",
-          "回购计划",
-          "连续亏损"
-        ],
-        "score": 49.86,
-        "holder_num": 18054.0,
-        "holder_change_ratio": -1.220112709963,
-        "holder_avg_shares": 9147.36484989476,
-        "holder_date": "2026-11-20"
       },
       {
         "code": "000751",
